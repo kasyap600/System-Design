@@ -43,7 +43,7 @@ class YoutubeChannel {
     }
 
     // Channel uploads a video
-    @Override 
+
     public void uploadVideo(String videoTitle){
         System.out.println("\n new video uploaded: " +videoTitle);
         // Notify all subscribers about the new video
