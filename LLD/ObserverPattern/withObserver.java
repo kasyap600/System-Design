@@ -24,7 +24,7 @@ class Subscriber implements Observer{
 
 
 // Create channel
-class YoutubeChannel implements Observer{
+class YoutubeChannel {
     private  List<Observer> subscribers=new ArrayList<>();
    
     public  void subscribe(Observer observer){
@@ -44,7 +44,7 @@ class YoutubeChannel implements Observer{
 
     // Channel uploads a video
     @Override 
-    public void update(String videoTitle){
+    public void uploadVideo(String videoTitle){
         System.out.println("\n new video uploaded: " +videoTitle);
         // Notify all subscribers about the new video
         notifySubscribers(videoTitle);
@@ -65,13 +65,13 @@ class withObserver{
         channel.subscribe(s3);
 
         // Channel uploads a video
-        channel.update("Observer Pattern Explained");
+        channel.uploadVideo("Observer Pattern Explained");
 
         // Rahul unsubscribes
         channel.unsubscribe(s2);
 
         // Channel uploads a video
-        channel.update("Factory Pattern Explained");
+        channel.uploadVideo("Factory Pattern Explained");
     }
 }
 
